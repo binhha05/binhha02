@@ -1,0 +1,16 @@
+{
+    "development": {
+        "username": "sa",
+        "password": "binhha2005",
+        "database": "my_node_db",
+        "host": "127.0.0.1",
+        "dialect": "mssql",
+        "logging": false,
+        "dialectOptions": {
+            "options": {
+                "encrypt": false,
+                "trustServerCertificate": true
+            }
+        }
+    }
+}
